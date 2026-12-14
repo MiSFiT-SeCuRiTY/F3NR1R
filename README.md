@@ -148,3 +148,59 @@ F3NR1R/
 ├── scripts/              # Build, validation, and packaging scripts
 └── tests/                # Vitest unit and integration tests
 ```
+
+
+---
+
+## 🤝 Contributing
+
+Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+Please ensure your code passes all tests (`npm run test`) and type checks (`npm run typecheck`) before submitting a PR.
+
+---
+
+## 🛡️ Security Policy
+
+Because F3NR1R is a security tool, we take vulnerabilities in our own code seriously. 
+
+**Please do not report security vulnerabilities through public GitHub issues.** 
+
+If you discover a flaw in F3NR1R's detection engine or a way to bypass the warning screens, please email the maintainers directly at `misfitsecurity@gmail.com` or reach out via GitHub Private Vulnerability Reporting. We will review the issue and patch it as quickly as possible.
+
+---
+
+## 📜 License
+
+Distributed under the **GNU General Public License v3.0**. See `LICENSE` for more information.
+
+```text
+F3NR1R — Web Threat Intelligence
+Copyright (C) 2026 F3NR1R Contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+```
+
+---
+
+## ⭐ Acknowledgements
+
+This project would not be possible without the incredible open-source tools and datasets that power it:
+
+*   **[ONNX Runtime Web](https://onnxruntime.ai/)** — For making local, privacy-preserving, in-browser Machine Learning inference possible via WebAssembly.
+*   **[React](https://react.dev/) & [Vite](https://vitejs.dev/)** — For the incredibly fast and modern UI framework and build tooling.
+*   **[PhiUSIIL (UCI)](https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset)** — For providing the massive, high-quality dataset of legitimate and phishing URLs used to train the detection model.
+*   **[Vitest](https://vitest.dev/)** — For the blazing-fast unit and integration testing suite.
+
+---

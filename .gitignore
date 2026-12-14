@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output (We upload the ZIPs to Releases, not to the code)
+dist/
+releases/
+
+# Coverage
+coverage/
+
+# Python virtual environment (Used for training the model)
+.venv/
+__pycache__/
+*.pyc
+*.onnx.tmp
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment Variables
+.env
+.env.local

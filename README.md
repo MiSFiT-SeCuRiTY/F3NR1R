@@ -1,4 +1,9 @@
-# F3NR1R 🦅
+<div align="center">
+
+<img width="500" height="256" alt="gpt-image-2 5-sunburst_Create_a_professional_high-tech_open-source_GitHub_repository_banner_16_9_aspect-0" src="https://github.com/user-attachments/assets/27b7f2a9-7a4f-40bf-99d2-a533acbdfed2" />
+
+
+# 🐺 F3NR1R 🐺
 
 **DETECT. ANALYZE. DEFEND. / The Hunter of Digital Threats.**
 
@@ -7,6 +12,7 @@
 [![Platform: Chrome Edge](https://img.shields.io/badge/Platform-Chrome%20%7C%20Edge-green.svg)](https://microsoft.microsoft.com/en-us/edge/extensions)
 [![Open Source](https://img.shields.io/badge/Open%20Source-✔-critical.svg)](https://github.com/yourusername/F3NR1R)
 
+</div>
 ---
 
 ## For Users 👤

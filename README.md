@@ -204,3 +204,5 @@ This project would not be possible without the incredible open-source tools and 
 *   **[Vitest](https://vitest.dev/)** — For the blazing-fast unit and integration testing suite.
 
 ---
+
+<p align="center"> <i>F3NR1R — The Hunter of Digital Threats.</i><br> <b>DETECT. ANALYZE. DEFEND.</b> </p>

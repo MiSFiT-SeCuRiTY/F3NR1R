@@ -100,7 +100,6 @@ Settings
 
 ---
 
-## For Developers 👨‍💻
 
 ### 🏗️ Architecture
 - **Manifest V3** service worker + background scripts.
@@ -120,34 +119,6 @@ Settings
 | Testing | Vitest |
 | Styling | Custom CSS (dark mode) |
 | Packaging | `web-ext` (Chrome/Edge) |
-
-### 🚀 Terminal Commands
-```bash
-npm install          # Install dependencies
-npm run ort          # Copy ONNX WASM files into dist/
-npm run icons        # Generate PNG icons (via icon font generator)
-npm run test         # Run 101 tests with Vitest
-npm run build        # Build for Chrome & Edge
-npm run validate     # Validate the build (lint + manifest check)
-npm run package      # Create .zip releases
-```
-
-### 📁 Project Folder Structure
-
-```bash
-F3NR1R/
-├── public/               # Static assets (Branding, Icons, ONNX model, WASM)
-├── src/
-│   ├── background/       # Service Worker, Navigation Monitor, DNR rules
-│   ├── content/          # Page inspectors (forms, iframes, clipboard)
-│   ├── engine/           # ML classifier, URL analyzer, Guards, Risk Engine
-│   ├── intelligence/     # External provider adapters & caching
-│   ├── pages/            # React UIs (Popup, Dashboard, Warning, Hunter)
-│   ├── storage/          # IndexedDB & chrome.storage wrappers
-│   └── types/            # Shared TypeScript interfaces
-├── scripts/              # Build, validation, and packaging scripts
-└── tests/                # Vitest unit and integration tests
-```
 
 
 ---

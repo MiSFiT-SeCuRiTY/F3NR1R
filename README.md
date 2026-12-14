@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="500" height="256" alt="gpt-image-2 5-sunburst_Create_a_professional_high-tech_open-source_GitHub_repository_banner_16_9_aspect-0" src="https://github.com/user-attachments/assets/27b7f2a9-7a4f-40bf-99d2-a533acbdfed2" />
+<img width="800" height="356" alt="gpt-image-2 5-sunburst_Create_a_professional_high-tech_open-source_GitHub_repository_banner_16_9_aspect-0" src="https://github.com/user-attachments/assets/27b7f2a9-7a4f-40bf-99d2-a533acbdfed2" />
 
 
 # 🐺 F3NR1R 🐺

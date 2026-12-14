@@ -93,11 +93,12 @@ Settings
 ---
 
 ### 🛠️ Installation (Unpacked Extension)
-1. **Download** or **clone** this repository.
-2. Open Chrome/Edge and navigate to `chrome://extensions/` (or `edge://extensions/`).
-3. Enable **Developer mode** (toggle switch).
-4. Click **“Load unpacked”** and select the `dist/` folder of the project.
-5. The F3NR1R icon will appear in your toolbar—click it to open the dashboard.
+1. **Download** this tool from [Releases](https://github.com/MiSFiT-SeCuRiTY/F3NR1R/releases) - For Chrome and Edge Users there are Different Zip.
+2. After Downloading the zip file, Extract in into the folder.
+3. Open Chrome/Edge and navigate to `chrome://extensions/` (or `edge://extensions/`).
+4. Enable **Developer mode** (toggle switch).
+5. Click **“Load unpacked”** and select the extracted `F3NR1R-Chrome-vx.x.x` or `F3NR1R-Edge-vx.x.x` folder of the project.
+6. The F3NR1R icon will appear in your toolbar—click it to open the dashboard.
 
 ---
 

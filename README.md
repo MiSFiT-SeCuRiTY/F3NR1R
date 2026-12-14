@@ -16,8 +16,6 @@
 
 ---
 
-## For Users 👤
-
 ### What is F3NR1R?
 F3NR1R is a free, open‑source browser security extension for Chrome and Edge that **detects phishing links, malicious URLs, and fraudulent login pages**—completely offline, with no telemetry and no external API keys required for core protection.
 
